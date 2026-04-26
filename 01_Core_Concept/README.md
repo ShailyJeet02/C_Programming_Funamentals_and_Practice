@@ -1,4 +1,4 @@
-Core Concepts in C Programming
+# Core Concepts in C Programming
 
 This folder contains basic C programs focused on beginner-level concepts. The programs are designed to help build a strong foundation in C programming.
 
