@@ -1,4 +1,4 @@
-Practice Problems in C Programming
+# Practice Problems in C Programming
 
 This folder contains basic practice programs written in the C language. These programs are focused on improving logical thinking and problem-solving skills.
 
