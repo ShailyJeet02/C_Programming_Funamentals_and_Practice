@@ -1,4 +1,4 @@
-C Programming Fundamentals and Practice 🚀
+# C Programming Fundamentals and Practice 🚀
 
 This repository is dedicated to learning and practicing the C programming language from basic to advanced concepts. It is designed to build a strong foundation by covering all essential programming elements step by step.
 
