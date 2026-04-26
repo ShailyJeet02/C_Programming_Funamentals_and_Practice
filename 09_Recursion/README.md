@@ -1,4 +1,4 @@
-🔹 Recursion in C Language
+# 🔹 Recursion in C Language
 
 
 Recursion in C is a programming technique where a function calls itself repeatedly to solve a problem. It is mainly used to break down complex problems into smaller and simpler subproblems, making the logic easier to understand and implement.

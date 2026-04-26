@@ -1,4 +1,4 @@
-🔹 Star Pattern Programs in C
+# 🔹 Star Pattern Programs in C
 
 
 This section contains various star pattern programs implemented using the C programming language. 

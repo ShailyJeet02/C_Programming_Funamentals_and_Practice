@@ -1,4 +1,4 @@
-📌 Prime Number Programs 
+# 📌 Prime Number Programs 
 
 
 This section includes a collection of programs based on prime number problems, implemented using different looping concepts in C.

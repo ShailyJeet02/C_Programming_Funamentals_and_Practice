@@ -1,4 +1,4 @@
-📌 Looping Statements
+# 📌 Looping Statements
 
 
 Looping statements are used to execute a block of code repeatedly based on a given condition. They help reduce code duplication and make programs more efficient and manageable.

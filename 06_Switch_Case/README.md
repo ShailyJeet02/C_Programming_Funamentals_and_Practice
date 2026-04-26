@@ -1,4 +1,4 @@
-🔹 Switch Case Statement in C
+# 🔹 Switch Case Statement in C
 
 
 The switch case statement in C is a multi-branch decision-making statement used to execute one block of code among many based on the value of a variable or expression.

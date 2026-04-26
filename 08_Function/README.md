@@ -1,4 +1,4 @@
-🔹 Functions in C Language
+# 🔹 Functions in C Language
 
 
 A function in C is a reusable block of code designed to perform a specific task. It helps in dividing a large program into smaller, manageable parts, making the code more organized, readable, and easier to maintain. Functions promote code reusability and reduce duplication, which improves overall program efficiency.
